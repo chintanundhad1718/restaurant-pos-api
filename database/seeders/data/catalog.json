@@ -1,0 +1,1396 @@
+{
+  "settings": {
+    "restaurant": {
+      "name": "Saffron Table",
+      "legalName": "Saffron Table Hospitality Pvt. Ltd.",
+      "gstin": "29ABCDE1234F1Z5",
+      "fssai": "11224999000123",
+      "phone": "080 4123 5678",
+      "email": "hello@saffrontable.example",
+      "address": "80 Feet Road, 4th Block, Koramangala, Bengaluru 560034"
+    },
+    "billing": {
+      "serviceChargePercent": 5,
+      "serviceChargeDefault": false,
+      "packingCharge": 30,
+      "deliveryFee": 40,
+      "chargesTaxRate": 5,
+      "maxDiscountPercent": 50,
+      "placeOfSupply": "Karnataka (29)",
+      "upiVpa": "saffrontable@examplebank",
+      "upiPayeeName": "Saffron Table"
+    },
+    "receipt": {
+      "header": "",
+      "footer": "Thank you! Visit again.",
+      "showGstin": true,
+      "showWaiter": true,
+      "showHsn": true,
+      "paperWidth": "80"
+    }
+  },
+  "branches": [
+    {
+      "publicId": "br_kor",
+      "code": "BLR-KOR"
+    },
+    {
+      "publicId": "br_ind",
+      "code": "BLR-IND"
+    },
+    {
+      "publicId": "br_hsr",
+      "code": "BLR-HSR"
+    },
+    {
+      "publicId": "br_bnd",
+      "code": "BOM-BND"
+    }
+  ],
+  "printers": [
+    {
+      "id": "prn_1",
+      "name": "Front counter",
+      "role": "receipt",
+      "connection": "usb",
+      "address": "USB001",
+      "enabled": true
+    },
+    {
+      "id": "prn_2",
+      "name": "Main kitchen",
+      "role": "kitchen",
+      "connection": "network",
+      "address": "192.168.1.51",
+      "enabled": true
+    },
+    {
+      "id": "prn_3",
+      "name": "Bar",
+      "role": "bar",
+      "connection": "network",
+      "address": "192.168.1.52",
+      "enabled": true
+    }
+  ],
+  "taxClasses": [
+    {
+      "id": "gst_5",
+      "name": "GST 5% (restaurant service)",
+      "rate": 5,
+      "inclusive": false,
+      "hsnSac": "996331"
+    },
+    {
+      "id": "gst_40_mrp",
+      "name": "GST 40% (aerated drinks, MRP inclusive)",
+      "rate": 40,
+      "inclusive": true,
+      "hsnSac": "2202"
+    },
+    {
+      "id": "gst_5_mrp",
+      "name": "GST 5% (packaged water, MRP inclusive)",
+      "rate": 5,
+      "inclusive": true,
+      "hsnSac": "2201"
+    }
+  ],
+  "categories": [
+    {
+      "id": "starters",
+      "name": "Starters",
+      "icon": "salad"
+    },
+    {
+      "id": "mains",
+      "name": "Main Course",
+      "icon": "cooking-pot"
+    },
+    {
+      "id": "breads",
+      "name": "Breads & Rice",
+      "icon": "wheat"
+    },
+    {
+      "id": "pizza",
+      "name": "Pizza",
+      "icon": "pizza"
+    },
+    {
+      "id": "burgers",
+      "name": "Burgers",
+      "icon": "sandwich"
+    },
+    {
+      "id": "beverages",
+      "name": "Beverages",
+      "icon": "coffee"
+    },
+    {
+      "id": "desserts",
+      "name": "Desserts",
+      "icon": "ice-cream"
+    }
+  ],
+  "items": [
+    {
+      "id": "st_paneer_tikka",
+      "name": "Paneer Tikka",
+      "categoryId": "starters",
+      "description": "Cottage cheese, tandoor-grilled with hung-curd marinade",
+      "price": 289,
+      "diet": "veg",
+      "taxClassId": "gst_5",
+      "available": true,
+      "popular": true,
+      "spicy": true,
+      "addonGroups": [
+        {
+          "id": "spice",
+          "name": "Spice level",
+          "min": 1,
+          "max": 1,
+          "options": [
+            {
+              "id": "mild",
+              "name": "Mild",
+              "price": 0
+            },
+            {
+              "id": "medium",
+              "name": "Medium",
+              "price": 0
+            },
+            {
+              "id": "hot",
+              "name": "Hot",
+              "price": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "st_hara_kebab",
+      "name": "Hara Bhara Kebab",
+      "categoryId": "starters",
+      "description": "Spinach, green peas and potato patties",
+      "price": 229,
+      "diet": "veg",
+      "taxClassId": "gst_5",
+      "available": true
+    },
+    {
+      "id": "st_crispy_corn",
+      "name": "Crispy Corn Pepper Salt",
+      "categoryId": "starters",
+      "description": "Fried sweet corn tossed with pepper and spring onion",
+      "price": 219,
+      "diet": "veg",
+      "taxClassId": "gst_5",
+      "available": true
+    },
+    {
+      "id": "st_chilli_paneer",
+      "name": "Chilli Paneer Dry",
+      "categoryId": "starters",
+      "description": "Indo-Chinese wok-tossed paneer with peppers",
+      "price": 269,
+      "diet": "veg",
+      "taxClassId": "gst_5",
+      "available": true,
+      "spicy": true
+    },
+    {
+      "id": "st_chicken_tikka",
+      "name": "Chicken Tikka",
+      "categoryId": "starters",
+      "description": "Boneless chicken, smoky tandoor finish",
+      "price": 339,
+      "diet": "non_veg",
+      "taxClassId": "gst_5",
+      "available": true,
+      "popular": true,
+      "spicy": true,
+      "addonGroups": [
+        {
+          "id": "spice",
+          "name": "Spice level",
+          "min": 1,
+          "max": 1,
+          "options": [
+            {
+              "id": "mild",
+              "name": "Mild",
+              "price": 0
+            },
+            {
+              "id": "medium",
+              "name": "Medium",
+              "price": 0
+            },
+            {
+              "id": "hot",
+              "name": "Hot",
+              "price": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "st_chicken_65",
+      "name": "Chicken 65",
+      "categoryId": "starters",
+      "description": "Chennai-style fried chicken with curry leaves",
+      "price": 319,
+      "diet": "non_veg",
+      "taxClassId": "gst_5",
+      "available": true,
+      "spicy": true
+    },
+    {
+      "id": "st_fish_amritsari",
+      "name": "Amritsari Fish",
+      "categoryId": "starters",
+      "description": "Gram-flour battered basa, carom and chilli",
+      "price": 379,
+      "diet": "non_veg",
+      "taxClassId": "gst_5",
+      "available": false
+    },
+    {
+      "id": "st_egg_bhurji",
+      "name": "Masala Egg Bhurji",
+      "categoryId": "starters",
+      "description": "Spiced scrambled eggs with pav",
+      "price": 179,
+      "diet": "egg",
+      "taxClassId": "gst_5",
+      "available": true
+    },
+    {
+      "id": "mn_dal_makhani",
+      "name": "Dal Makhani",
+      "categoryId": "mains",
+      "description": "Black lentils slow-cooked overnight with butter and cream",
+      "price": 299,
+      "diet": "veg",
+      "taxClassId": "gst_5",
+      "available": true,
+      "popular": true,
+      "variants": [
+        {
+          "id": "half",
+          "name": "Half",
+          "price": 179
+        },
+        {
+          "id": "full",
+          "name": "Full",
+          "price": 299
+        }
+      ]
+    },
+    {
+      "id": "mn_paneer_butter",
+      "name": "Paneer Butter Masala",
+      "categoryId": "mains",
+      "description": "Paneer in a rich tomato and cashew gravy",
+      "price": 329,
+      "diet": "veg",
+      "taxClassId": "gst_5",
+      "available": true,
+      "popular": true,
+      "variants": [
+        {
+          "id": "half",
+          "name": "Half",
+          "price": 197
+        },
+        {
+          "id": "full",
+          "name": "Full",
+          "price": 329
+        }
+      ]
+    },
+    {
+      "id": "mn_kadai_veg",
+      "name": "Kadai Vegetable",
+      "categoryId": "mains",
+      "description": "Seasonal vegetables with kadai masala",
+      "price": 279,
+      "diet": "veg",
+      "taxClassId": "gst_5",
+      "available": true,
+      "spicy": true,
+      "variants": [
+        {
+          "id": "half",
+          "name": "Half",
+          "price": 167
+        },
+        {
+          "id": "full",
+          "name": "Full",
+          "price": 279
+        }
+      ]
+    },
+    {
+      "id": "mn_palak_paneer",
+      "name": "Palak Paneer",
+      "categoryId": "mains",
+      "description": "Paneer in smooth spinach gravy",
+      "price": 309,
+      "diet": "veg",
+      "taxClassId": "gst_5",
+      "available": true,
+      "variants": [
+        {
+          "id": "half",
+          "name": "Half",
+          "price": 185
+        },
+        {
+          "id": "full",
+          "name": "Full",
+          "price": 309
+        }
+      ]
+    },
+    {
+      "id": "mn_butter_chicken",
+      "name": "Butter Chicken",
+      "categoryId": "mains",
+      "description": "Tandoori chicken in velvety makhani gravy",
+      "price": 389,
+      "diet": "non_veg",
+      "taxClassId": "gst_5",
+      "available": true,
+      "popular": true,
+      "variants": [
+        {
+          "id": "half",
+          "name": "Half",
+          "price": 233
+        },
+        {
+          "id": "full",
+          "name": "Full",
+          "price": 389
+        }
+      ]
+    },
+    {
+      "id": "mn_mutton_rogan",
+      "name": "Mutton Rogan Josh",
+      "categoryId": "mains",
+      "description": "Kashmiri-style slow-cooked mutton",
+      "price": 469,
+      "diet": "non_veg",
+      "taxClassId": "gst_5",
+      "available": true,
+      "spicy": true,
+      "variants": [
+        {
+          "id": "half",
+          "name": "Half",
+          "price": 281
+        },
+        {
+          "id": "full",
+          "name": "Full",
+          "price": 469
+        }
+      ]
+    },
+    {
+      "id": "mn_egg_curry",
+      "name": "Egg Curry",
+      "categoryId": "mains",
+      "description": "Boiled eggs in onion-tomato masala",
+      "price": 249,
+      "diet": "egg",
+      "taxClassId": "gst_5",
+      "available": true
+    },
+    {
+      "id": "br_butter_naan",
+      "name": "Butter Naan",
+      "categoryId": "breads",
+      "description": "Tandoor naan brushed with butter",
+      "price": 69,
+      "diet": "veg",
+      "taxClassId": "gst_5",
+      "available": true,
+      "popular": true
+    },
+    {
+      "id": "br_garlic_naan",
+      "name": "Garlic Naan",
+      "categoryId": "breads",
+      "description": "Naan with garlic and coriander",
+      "price": 79,
+      "diet": "veg",
+      "taxClassId": "gst_5",
+      "available": true
+    },
+    {
+      "id": "br_tandoori_roti",
+      "name": "Tandoori Roti",
+      "categoryId": "breads",
+      "description": "Whole wheat, tandoor-baked",
+      "price": 39,
+      "diet": "veg",
+      "taxClassId": "gst_5",
+      "available": true
+    },
+    {
+      "id": "br_laccha",
+      "name": "Laccha Paratha",
+      "categoryId": "breads",
+      "description": "Layered flaky whole wheat paratha",
+      "price": 69,
+      "diet": "veg",
+      "taxClassId": "gst_5",
+      "available": true
+    },
+    {
+      "id": "br_jeera_rice",
+      "name": "Jeera Rice",
+      "categoryId": "breads",
+      "description": "Basmati rice tempered with cumin",
+      "price": 189,
+      "diet": "veg",
+      "taxClassId": "gst_5",
+      "available": true
+    },
+    {
+      "id": "br_veg_biryani",
+      "name": "Veg Dum Biryani",
+      "categoryId": "breads",
+      "description": "Basmati, vegetables, saffron; served with raita",
+      "price": 299,
+      "diet": "veg",
+      "taxClassId": "gst_5",
+      "available": true
+    },
+    {
+      "id": "br_chicken_biryani",
+      "name": "Hyderabadi Chicken Biryani",
+      "categoryId": "breads",
+      "description": "Dum-cooked with mirchi ka salan and raita",
+      "price": 379,
+      "diet": "non_veg",
+      "taxClassId": "gst_5",
+      "available": true,
+      "popular": true,
+      "variants": [
+        {
+          "id": "reg",
+          "name": "Regular",
+          "price": 379
+        },
+        {
+          "id": "fam",
+          "name": "Family pack (serves 3)",
+          "price": 899
+        }
+      ]
+    },
+    {
+      "id": "pz_margherita",
+      "name": "Margherita",
+      "categoryId": "pizza",
+      "description": "San Marzano tomato, mozzarella, basil",
+      "price": 299,
+      "diet": "veg",
+      "taxClassId": "gst_5",
+      "available": true,
+      "popular": true,
+      "variants": [
+        {
+          "id": "reg",
+          "name": "Regular 8\"",
+          "price": 299
+        },
+        {
+          "id": "med",
+          "name": "Medium 10\"",
+          "price": 449
+        },
+        {
+          "id": "lrg",
+          "name": "Large 12\"",
+          "price": 589
+        }
+      ],
+      "addonGroups": [
+        {
+          "id": "pz_crust",
+          "name": "Crust",
+          "min": 1,
+          "max": 1,
+          "options": [
+            {
+              "id": "classic",
+              "name": "Classic hand-tossed",
+              "price": 0
+            },
+            {
+              "id": "thin",
+              "name": "Thin crust",
+              "price": 0
+            },
+            {
+              "id": "stuffed",
+              "name": "Cheese burst",
+              "price": 99
+            }
+          ]
+        },
+        {
+          "id": "pz_top",
+          "name": "Extra toppings",
+          "min": 0,
+          "max": 4,
+          "options": [
+            {
+              "id": "cheese",
+              "name": "Extra cheese",
+              "price": 60
+            },
+            {
+              "id": "jalapeno",
+              "name": "Jalapeños",
+              "price": 40
+            },
+            {
+              "id": "olives",
+              "name": "Black olives",
+              "price": 40
+            },
+            {
+              "id": "paneer",
+              "name": "Paneer cubes",
+              "price": 70
+            },
+            {
+              "id": "mushroom",
+              "name": "Mushrooms",
+              "price": 50
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pz_farmhouse",
+      "name": "Farmhouse",
+      "categoryId": "pizza",
+      "description": "Onion, capsicum, tomato, mushroom",
+      "price": 369,
+      "diet": "veg",
+      "taxClassId": "gst_5",
+      "available": true,
+      "variants": [
+        {
+          "id": "reg",
+          "name": "Regular 8\"",
+          "price": 369
+        },
+        {
+          "id": "med",
+          "name": "Medium 10\"",
+          "price": 519
+        },
+        {
+          "id": "lrg",
+          "name": "Large 12\"",
+          "price": 659
+        }
+      ],
+      "addonGroups": [
+        {
+          "id": "pz_crust",
+          "name": "Crust",
+          "min": 1,
+          "max": 1,
+          "options": [
+            {
+              "id": "classic",
+              "name": "Classic hand-tossed",
+              "price": 0
+            },
+            {
+              "id": "thin",
+              "name": "Thin crust",
+              "price": 0
+            },
+            {
+              "id": "stuffed",
+              "name": "Cheese burst",
+              "price": 99
+            }
+          ]
+        },
+        {
+          "id": "pz_top",
+          "name": "Extra toppings",
+          "min": 0,
+          "max": 4,
+          "options": [
+            {
+              "id": "cheese",
+              "name": "Extra cheese",
+              "price": 60
+            },
+            {
+              "id": "jalapeno",
+              "name": "Jalapeños",
+              "price": 40
+            },
+            {
+              "id": "olives",
+              "name": "Black olives",
+              "price": 40
+            },
+            {
+              "id": "paneer",
+              "name": "Paneer cubes",
+              "price": 70
+            },
+            {
+              "id": "mushroom",
+              "name": "Mushrooms",
+              "price": 50
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pz_paneer_tikka",
+      "name": "Paneer Tikka Pizza",
+      "categoryId": "pizza",
+      "description": "Tandoori paneer, onion, mint mayo",
+      "price": 399,
+      "diet": "veg",
+      "taxClassId": "gst_5",
+      "available": true,
+      "spicy": true,
+      "variants": [
+        {
+          "id": "reg",
+          "name": "Regular 8\"",
+          "price": 399
+        },
+        {
+          "id": "med",
+          "name": "Medium 10\"",
+          "price": 549
+        },
+        {
+          "id": "lrg",
+          "name": "Large 12\"",
+          "price": 689
+        }
+      ],
+      "addonGroups": [
+        {
+          "id": "pz_crust",
+          "name": "Crust",
+          "min": 1,
+          "max": 1,
+          "options": [
+            {
+              "id": "classic",
+              "name": "Classic hand-tossed",
+              "price": 0
+            },
+            {
+              "id": "thin",
+              "name": "Thin crust",
+              "price": 0
+            },
+            {
+              "id": "stuffed",
+              "name": "Cheese burst",
+              "price": 99
+            }
+          ]
+        },
+        {
+          "id": "pz_top",
+          "name": "Extra toppings",
+          "min": 0,
+          "max": 4,
+          "options": [
+            {
+              "id": "cheese",
+              "name": "Extra cheese",
+              "price": 60
+            },
+            {
+              "id": "jalapeno",
+              "name": "Jalapeños",
+              "price": 40
+            },
+            {
+              "id": "olives",
+              "name": "Black olives",
+              "price": 40
+            },
+            {
+              "id": "paneer",
+              "name": "Paneer cubes",
+              "price": 70
+            },
+            {
+              "id": "mushroom",
+              "name": "Mushrooms",
+              "price": 50
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pz_bbq_chicken",
+      "name": "BBQ Chicken",
+      "categoryId": "pizza",
+      "description": "Smoked chicken, BBQ sauce, red onion",
+      "price": 449,
+      "diet": "non_veg",
+      "taxClassId": "gst_5",
+      "available": true,
+      "variants": [
+        {
+          "id": "reg",
+          "name": "Regular 8\"",
+          "price": 449
+        },
+        {
+          "id": "med",
+          "name": "Medium 10\"",
+          "price": 599
+        },
+        {
+          "id": "lrg",
+          "name": "Large 12\"",
+          "price": 739
+        }
+      ],
+      "addonGroups": [
+        {
+          "id": "pz_crust",
+          "name": "Crust",
+          "min": 1,
+          "max": 1,
+          "options": [
+            {
+              "id": "classic",
+              "name": "Classic hand-tossed",
+              "price": 0
+            },
+            {
+              "id": "thin",
+              "name": "Thin crust",
+              "price": 0
+            },
+            {
+              "id": "stuffed",
+              "name": "Cheese burst",
+              "price": 99
+            }
+          ]
+        },
+        {
+          "id": "pz_top",
+          "name": "Extra toppings",
+          "min": 0,
+          "max": 4,
+          "options": [
+            {
+              "id": "cheese",
+              "name": "Extra cheese",
+              "price": 60
+            },
+            {
+              "id": "jalapeno",
+              "name": "Jalapeños",
+              "price": 40
+            },
+            {
+              "id": "olives",
+              "name": "Black olives",
+              "price": 40
+            },
+            {
+              "id": "paneer",
+              "name": "Paneer cubes",
+              "price": 70
+            },
+            {
+              "id": "mushroom",
+              "name": "Mushrooms",
+              "price": 50
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bg_aloo_tikki",
+      "name": "Aloo Tikki Burger",
+      "categoryId": "burgers",
+      "description": "Spiced potato patty, mint mayo",
+      "price": 149,
+      "diet": "veg",
+      "taxClassId": "gst_5",
+      "available": true,
+      "addonGroups": [
+        {
+          "id": "bg_add",
+          "name": "Add-ons",
+          "min": 0,
+          "max": 3,
+          "options": [
+            {
+              "id": "cheese",
+              "name": "Cheese slice",
+              "price": 30
+            },
+            {
+              "id": "fries",
+              "name": "Make it a meal (fries + drink)",
+              "price": 129
+            },
+            {
+              "id": "egg",
+              "name": "Fried egg",
+              "price": 35
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bg_paneer",
+      "name": "Crispy Paneer Burger",
+      "categoryId": "burgers",
+      "description": "Crumbed paneer, peri-peri sauce, slaw",
+      "price": 219,
+      "diet": "veg",
+      "taxClassId": "gst_5",
+      "available": true,
+      "popular": true,
+      "addonGroups": [
+        {
+          "id": "bg_add",
+          "name": "Add-ons",
+          "min": 0,
+          "max": 3,
+          "options": [
+            {
+              "id": "cheese",
+              "name": "Cheese slice",
+              "price": 30
+            },
+            {
+              "id": "fries",
+              "name": "Make it a meal (fries + drink)",
+              "price": 129
+            },
+            {
+              "id": "egg",
+              "name": "Fried egg",
+              "price": 35
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bg_chicken",
+      "name": "Classic Chicken Burger",
+      "categoryId": "burgers",
+      "description": "Grilled chicken, lettuce, burger sauce",
+      "price": 249,
+      "diet": "non_veg",
+      "taxClassId": "gst_5",
+      "available": true,
+      "addonGroups": [
+        {
+          "id": "bg_add",
+          "name": "Add-ons",
+          "min": 0,
+          "max": 3,
+          "options": [
+            {
+              "id": "cheese",
+              "name": "Cheese slice",
+              "price": 30
+            },
+            {
+              "id": "fries",
+              "name": "Make it a meal (fries + drink)",
+              "price": 129
+            },
+            {
+              "id": "egg",
+              "name": "Fried egg",
+              "price": 35
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bg_double",
+      "name": "Double Smash Burger",
+      "categoryId": "burgers",
+      "description": "Two smashed chicken patties, cheddar",
+      "price": 329,
+      "diet": "non_veg",
+      "taxClassId": "gst_5",
+      "available": false,
+      "addonGroups": [
+        {
+          "id": "bg_add",
+          "name": "Add-ons",
+          "min": 0,
+          "max": 3,
+          "options": [
+            {
+              "id": "cheese",
+              "name": "Cheese slice",
+              "price": 30
+            },
+            {
+              "id": "fries",
+              "name": "Make it a meal (fries + drink)",
+              "price": 129
+            },
+            {
+              "id": "egg",
+              "name": "Fried egg",
+              "price": 35
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bv_masala_chai",
+      "name": "Masala Chai",
+      "categoryId": "beverages",
+      "description": "Assam tea with ginger and cardamom",
+      "price": 59,
+      "diet": "veg",
+      "taxClassId": "gst_5",
+      "available": true
+    },
+    {
+      "id": "bv_filter_coffee",
+      "name": "Filter Coffee",
+      "categoryId": "beverages",
+      "description": "South Indian decoction coffee",
+      "price": 79,
+      "diet": "veg",
+      "taxClassId": "gst_5",
+      "available": true,
+      "popular": true
+    },
+    {
+      "id": "bv_sweet_lassi",
+      "name": "Lassi",
+      "categoryId": "beverages",
+      "description": "Thick churned yoghurt drink",
+      "price": 119,
+      "diet": "veg",
+      "taxClassId": "gst_5",
+      "available": true,
+      "variants": [
+        {
+          "id": "sweet",
+          "name": "Sweet",
+          "price": 119
+        },
+        {
+          "id": "salted",
+          "name": "Salted",
+          "price": 109
+        },
+        {
+          "id": "mango",
+          "name": "Mango",
+          "price": 149
+        }
+      ]
+    },
+    {
+      "id": "bv_fresh_lime",
+      "name": "Fresh Lime Soda",
+      "categoryId": "beverages",
+      "description": "Sweet, salted or mixed",
+      "price": 99,
+      "diet": "veg",
+      "taxClassId": "gst_5",
+      "available": true,
+      "variants": [
+        {
+          "id": "sweet",
+          "name": "Sweet",
+          "price": 99
+        },
+        {
+          "id": "salted",
+          "name": "Salted",
+          "price": 99
+        },
+        {
+          "id": "mixed",
+          "name": "Mixed",
+          "price": 99
+        }
+      ]
+    },
+    {
+      "id": "bv_cold_coffee",
+      "name": "Cold Coffee",
+      "categoryId": "beverages",
+      "description": "Blended with vanilla ice cream",
+      "price": 169,
+      "diet": "veg",
+      "taxClassId": "gst_5",
+      "available": true
+    },
+    {
+      "id": "bv_coke",
+      "name": "Coca-Cola (300 ml can)",
+      "categoryId": "beverages",
+      "description": "Sold at MRP, GST included",
+      "price": 40,
+      "diet": "veg",
+      "taxClassId": "gst_40_mrp",
+      "available": true
+    },
+    {
+      "id": "bv_water",
+      "name": "Packaged Water (1 L)",
+      "categoryId": "beverages",
+      "description": "Sold at MRP, GST included",
+      "price": 20,
+      "diet": "veg",
+      "taxClassId": "gst_5_mrp",
+      "available": true
+    },
+    {
+      "id": "ds_gulab_jamun",
+      "name": "Gulab Jamun (2 pcs)",
+      "categoryId": "desserts",
+      "description": "Warm khoya dumplings in rose syrup",
+      "price": 119,
+      "diet": "veg",
+      "taxClassId": "gst_5",
+      "available": true,
+      "popular": true
+    },
+    {
+      "id": "ds_rasmalai",
+      "name": "Rasmalai (2 pcs)",
+      "categoryId": "desserts",
+      "description": "Chenna discs in saffron milk",
+      "price": 149,
+      "diet": "veg",
+      "taxClassId": "gst_5",
+      "available": true
+    },
+    {
+      "id": "ds_brownie",
+      "name": "Walnut Brownie with Ice Cream",
+      "categoryId": "desserts",
+      "description": "Warm brownie, vanilla scoop, chocolate sauce",
+      "price": 199,
+      "diet": "egg",
+      "taxClassId": "gst_5",
+      "available": true
+    },
+    {
+      "id": "ds_kulfi",
+      "name": "Malai Kulfi",
+      "categoryId": "desserts",
+      "description": "Traditional reduced-milk kulfi with pistachio",
+      "price": 129,
+      "diet": "veg",
+      "taxClassId": "gst_5",
+      "available": true
+    }
+  ],
+  "floors": [
+    {
+      "id": "ground",
+      "name": "Ground Floor"
+    },
+    {
+      "id": "first",
+      "name": "First Floor"
+    },
+    {
+      "id": "terrace",
+      "name": "Terrace"
+    }
+  ],
+  "tables": [
+    {
+      "id": "T1",
+      "name": "T1",
+      "floorId": "ground",
+      "capacity": 2,
+      "layout": {
+        "x": 6,
+        "y": 10,
+        "w": 8,
+        "h": 12.8,
+        "shape": "square"
+      }
+    },
+    {
+      "id": "T2",
+      "name": "T2",
+      "floorId": "ground",
+      "capacity": 4,
+      "layout": {
+        "x": 22,
+        "y": 8,
+        "w": 11,
+        "h": 17.6,
+        "shape": "square"
+      }
+    },
+    {
+      "id": "T3",
+      "name": "T3",
+      "floorId": "ground",
+      "capacity": 4,
+      "layout": {
+        "x": 40,
+        "y": 8,
+        "w": 11,
+        "h": 17.6,
+        "shape": "square"
+      }
+    },
+    {
+      "id": "T4",
+      "name": "T4",
+      "floorId": "ground",
+      "capacity": 4,
+      "layout": {
+        "x": 58,
+        "y": 8,
+        "w": 11,
+        "h": 17.6,
+        "shape": "round"
+      }
+    },
+    {
+      "id": "T5",
+      "name": "T5",
+      "floorId": "ground",
+      "capacity": 6,
+      "layout": {
+        "x": 6,
+        "y": 50,
+        "w": 18,
+        "h": 17.6,
+        "shape": "rect"
+      }
+    },
+    {
+      "id": "T6",
+      "name": "T6",
+      "floorId": "ground",
+      "capacity": 2,
+      "layout": {
+        "x": 30,
+        "y": 52,
+        "w": 8,
+        "h": 12.8,
+        "shape": "square"
+      }
+    },
+    {
+      "id": "T7",
+      "name": "T7",
+      "floorId": "ground",
+      "capacity": 4,
+      "layout": {
+        "x": 46,
+        "y": 50,
+        "w": 11,
+        "h": 17.6,
+        "shape": "round"
+      },
+      "reservation": {
+        "name": "Rohan Kapoor",
+        "guests": 4,
+        "time": "20:30",
+        "phone": "98450 12345"
+      }
+    },
+    {
+      "id": "T8",
+      "name": "T8",
+      "floorId": "ground",
+      "capacity": 8,
+      "layout": {
+        "x": 66,
+        "y": 50,
+        "w": 24,
+        "h": 17.6,
+        "shape": "rect"
+      }
+    },
+    {
+      "id": "F1",
+      "name": "F1",
+      "floorId": "first",
+      "capacity": 4,
+      "layout": {
+        "x": 8,
+        "y": 10,
+        "w": 11,
+        "h": 17.6,
+        "shape": "square"
+      }
+    },
+    {
+      "id": "F2",
+      "name": "F2",
+      "floorId": "first",
+      "capacity": 6,
+      "layout": {
+        "x": 28,
+        "y": 10,
+        "w": 18,
+        "h": 17.6,
+        "shape": "rect"
+      },
+      "reservation": {
+        "name": "Mehta family",
+        "guests": 6,
+        "time": "20:00",
+        "phone": "99860 44120"
+      }
+    },
+    {
+      "id": "F3",
+      "name": "F3",
+      "floorId": "first",
+      "capacity": 4,
+      "layout": {
+        "x": 54,
+        "y": 10,
+        "w": 11,
+        "h": 17.6,
+        "shape": "round"
+      }
+    },
+    {
+      "id": "F4",
+      "name": "F4",
+      "floorId": "first",
+      "capacity": 2,
+      "layout": {
+        "x": 74,
+        "y": 13,
+        "w": 8,
+        "h": 12.8,
+        "shape": "square"
+      }
+    },
+    {
+      "id": "F5",
+      "name": "F5",
+      "floorId": "first",
+      "capacity": 4,
+      "layout": {
+        "x": 8,
+        "y": 52,
+        "w": 11,
+        "h": 17.6,
+        "shape": "square"
+      }
+    },
+    {
+      "id": "F6",
+      "name": "F6",
+      "floorId": "first",
+      "capacity": 10,
+      "layout": {
+        "x": 30,
+        "y": 52,
+        "w": 30,
+        "h": 17.6,
+        "shape": "rect"
+      }
+    },
+    {
+      "id": "R1",
+      "name": "R1",
+      "floorId": "terrace",
+      "capacity": 2,
+      "layout": {
+        "x": 10,
+        "y": 12,
+        "w": 8,
+        "h": 12.8,
+        "shape": "square"
+      }
+    },
+    {
+      "id": "R2",
+      "name": "R2",
+      "floorId": "terrace",
+      "capacity": 4,
+      "layout": {
+        "x": 30,
+        "y": 10,
+        "w": 11,
+        "h": 17.6,
+        "shape": "round"
+      }
+    },
+    {
+      "id": "R3",
+      "name": "R3",
+      "floorId": "terrace",
+      "capacity": 4,
+      "layout": {
+        "x": 52,
+        "y": 10,
+        "w": 11,
+        "h": 17.6,
+        "shape": "round"
+      }
+    },
+    {
+      "id": "R4",
+      "name": "R4",
+      "floorId": "terrace",
+      "capacity": 6,
+      "layout": {
+        "x": 20,
+        "y": 52,
+        "w": 18,
+        "h": 17.6,
+        "shape": "rect"
+      }
+    }
+  ]
+}
